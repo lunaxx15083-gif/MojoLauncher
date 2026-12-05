@@ -141,6 +141,11 @@
         android:exported="false"
         android:theme="@android:style/Theme.DeviceDefault.NoActionBar" />
 
+    <activity
+        android:name="git.artdeell.mojo.content.ContentDetailActivity"
+        android:exported="false"
+        android:theme="@android:style/Theme.DeviceDefault.NoActionBar" />
+
     </application>
     <queries>
         <package android:name="git.mojo.ffmpeg"/>
