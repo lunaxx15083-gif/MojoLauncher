@@ -136,6 +136,11 @@
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
                 android:value="This application is intended to run a 3rd-party piece of software which cannot be managed using the activity's saved instance state. This service is used for background persistence of this piece of software."/>
         </service>
+        <activity
+        android:name="git.artdeell.mojo.content.ContentBrowserActivity"
+        android:exported="false"
+        android:theme="@android:style/Theme.DeviceDefault.NoActionBar" />
+
     </application>
     <queries>
         <package android:name="git.mojo.ffmpeg"/>

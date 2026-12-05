@@ -187,6 +187,7 @@ public class InstanceEditorFragment extends Fragment implements CropperUtils.Cro
         mDefaultJvmArgument = view.findViewById(R.id.vprof_editor_jre_args);
 
         mSaveButton = view.findViewById(R.id.vprof_editor_save_button);
+        git.artdeell.mojo.content.ContentButton.attach(mSaveButton, () -> mInstance);
         mDeleteButton = view.findViewById(R.id.vprof_editor_delete_button);
         mControlSelectButton = view.findViewById(R.id.vprof_editor_ctrl_button);
         mVersionSelectButton = view.findViewById(R.id.vprof_editor_version_button);
